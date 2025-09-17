@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Student Data</title>
+  <!-- Bootstrap -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+  <style>
+    body { background: #f8f9fa; }
+    header {
+      background: linear-gradient(rgba(13,110,253,0.85), rgba(0,0,0,0.6));
+      color: white;
+      padding: 60px 20px;
+      text-align: center;
+    }
+    header h1 { font-weight: 700; }
+    .table-container { overflow-x: auto; }
+  </style>
+</head>
+<body>
+  <!-- Navbar -->
+  <nav class="navbar navbar-expand-lg navbar-dark bg-dark shadow-sm sticky-top">
+    <div class="container">
+      <a class="navbar-brand fw-bold" href="index.html">CO-OP Portal</a>
+    </div>
+  </nav>
+
+  <!-- Header -->
+  <header>
+    <h1>Student Data</h1>
+    <p class="lead">Student Assessment Scores aligned to Course Outcomes (COs)</p>
+  </header>
+
+  <!-- Data Table -->
+  <section class="container my-5">
+    <h2 class="text-center mb-4">Student Performance Data</h2>
+    <div class="table-container">
+      <table class="table table-bordered table-striped table-hover shadow-sm align-middle">
+        <thead class="table-primary text-center">
+          <tr>
+            <th>Roll No</th>
+            <th>Name</th>
+            <th>Internal Assesment</th>
+            <th>Assignment</th>
+            <th>Final Exam</th>
+            <th>Total (%)</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr><td>101</td><td>Amit Sharma</td><td>18</td><td>15</td><td>52</td><td>85</td></tr>
+          <tr><td>102</td><td>Pooja Singh</td><td>16</td><td>14</td><td>50</td><td>80</td></tr>
+          <tr><td>103</td><td>Rahul Verma</td><td>20</td><td>13</td><td>55</td><td>88</td></tr>
+          <tr><td>104</td><td>Sneha Patil</td><td>15</td><td>12</td><td>48</td><td>75</td></tr>
+          <tr><td>105</td><td>Arjun Mehta</td><td>17</td><td>14</td><td>49</td><td>80</td></tr>
+          <tr><td>106</td><td>Kiran Joshi</td><td>19</td><td>13</td><td>54</td><td>86</td></tr>
+          <tr><td>107</td><td>Ananya Rao</td><td>14</td><td>12</td><td>47</td><td>73</td></tr>
+          <tr><td>108</td><td>Manish Gupta</td><td>18</td><td>15</td><td>53</td><td>86</td></tr>
+          <tr><td>109</td><td>Neha Kapoor</td><td>16</td><td>13</td><td>51</td><td>80</td></tr>
+          <tr><td>110</td><td>Suresh Reddy</td><td>20</td><td>14</td><td>56</td><td>90</td></tr>
+          <tr><td>111</td><td>Priya Nair</td><td>15</td><td>11</td><td>45</td><td>71</td></tr>
+          <tr><td>112</td><td>Vikas Yadav</td><td>17</td><td>14</td><td>52</td><td>83</td></tr>
+          <tr><td>113</td><td>Ritu Malhotra</td><td>19</td><td>15</td><td>55</td><td>89</td></tr>
+          <tr><td>114</td><td>Aryan Deshmukh</td><td>18</td><td>13</td><td>50</td><td>81</td></tr>
+          <tr><td>115</td><td>Swati Kulkarni</td><td>16</td><td>12</td><td>49</td><td>77</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+<!-- Student Performance Graphs -->
+<div class="container my-5">
+  <h2 class="text-center fw-bold mb-4">📊 Student Performance Reports</h2>
+  <p class="text-center text-muted mb-5">
+    Visual insights into student results to help analyze performance trends and distributions.
+  </p>
+
+  <div class="row g-4">
+    
+    <!-- Bar Chart: Total % per Student -->
+    <div class="col-md-6">
+      <div class="card shadow border-0">
+        <div class="card-header text-white fw-bold" style="background: linear-gradient(90deg, #ff6a00, #ee0979);">
+          Total % of Students
+        </div>
+        <div class="card-body">
+          <canvas id="studentBarChart"></canvas>
+        </div>
+      </div>
+    </div>
+
+    <!-- Line Chart: Trend of Performance -->
+    <div class="col-md-6">
+      <div class="card shadow border-0">
+        <div class="card-header text-white fw-bold" style="background: linear-gradient(90deg, #2980b9, #6dd5fa);">
+          Performance Trend
+        </div>
+        <div class="card-body">
+          <canvas id="studentLineChart"></canvas>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="row g-4 mt-4">
+    <!-- Pie Chart: Contribution of Evaluation -->
+    <div class="col-md-6">
+      <div class="card shadow border-0">
+        <div class="card-header text-white fw-bold" style="background: linear-gradient(90deg, #00b09b, #96c93d);">
+          Average Contribution of Components
+        </div>
+        <div class="card-body">
+          <canvas id="studentPieChart"></canvas>
+        </div>
+      </div>
+    </div>
+
+    <!-- Radar Chart: Top Performers -->
+    <div class="col-md-6">
+      <div class="card shadow border-0">
+        <div class="card-header text-white fw-bold" style="background: linear-gradient(90deg, #ff512f, #dd2476);">
+          Comparison of Top 5 Students
+        </div>
+        <div class="card-body">
+          <canvas id="studentRadarChart"></canvas>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+<script>
+  // Data
+  const names = ["Amit","Pooja","Rahul","Sneha","Arjun","Kiran","Ananya","Manish","Neha","Suresh","Priya","Vikas","Ritu","Aryan","Swati"];
+  const total = [85,80,88,75,80,86,73,86,80,90,71,83,89,81,77];
+  const internal = [18,16,20,15,17,19,14,18,16,20,15,17,19,18,16];
+  const assignment = [15,14,13,12,14,13,12,15,13,14,11,14,15,13,12];
+  const finalExam = [52,50,55,48,49,54,47,53,51,56,45,52,55,50,49];
+
+  // Bar Chart: Total % per student
+  new Chart(document.getElementById('studentBarChart'), {
+    type: 'bar',
+    data: {
+      labels: names,
+      datasets: [{
+        label: 'Total (%)',
+        data: total,
+        backgroundColor: '#ee0979'
+      }]
+    },
+    options: { responsive: true, plugins: { legend: { display: false } } }
+  });
+
+  // Line Chart: Trend
+  new Chart(document.getElementById('studentLineChart'), {
+    type: 'line',
+    data: {
+      labels: names,
+      datasets: [{
+        label: 'Total (%)',
+        data: total,
+        borderColor: '#2980b9',
+        backgroundColor: 'rgba(41,128,185,0.2)',
+        fill: true,
+        tension: 0.3
+      }]
+    },
+    options: { responsive: true }
+  });
+
+  // Pie Chart: Contribution of Components (average across all students)
+  const avgInternal = internal.reduce((a,b)=>a+b,0)/internal.length;
+  const avgAssignment = assignment.reduce((a,b)=>a+b,0)/assignment.length;
+  const avgFinal = finalExam.reduce((a,b)=>a+b,0)/finalExam.length;
+
+  new Chart(document.getElementById('studentPieChart'), {
+    type: 'pie',
+    data: {
+      labels: ['Internal Assessment','Assignment','Final Exam'],
+      datasets: [{
+        data: [avgInternal, avgAssignment, avgFinal],
+        backgroundColor: ['#00b09b','#96c93d','#ff6a00']
+      }]
+    }
+  });
+
+  // Radar Chart: Top 5 Students comparison
+  const topStudents = ["Suresh","Ritu","Rahul","Kiran","Manish"];
+  const topScores = {
+    "Suresh": [20,14,56,90],
+    "Ritu": [19,15,55,89],
+    "Rahul": [20,13,55,88],
+    "Kiran": [19,13,54,86],
+    "Manish": [18,15,53,86]
+  };
+
+  new Chart(document.getElementById('studentRadarChart'), {
+    type: 'radar',
+    data: {
+      labels: ['Internal','Assignment','Final Exam','Total %'],
+      datasets: topStudents.map((name,i)=>({
+        label: name,
+        data: topScores[name],
+        fill: true,
+        backgroundColor: `rgba(${50+i*40}, ${100+i*30}, ${200-i*30}, 0.2)`,
+        borderColor: `rgba(${50+i*40}, ${100+i*30}, ${200-i*30}, 1)`
+      }))
+    },
+    options: { responsive: true }
+  });
+</script>
+
+
+  <!-- Footer -->
+  <footer class="bg-dark text-light text-center py-3">
+    <p class="mb-0">© 2025 CO-OP Portal. All rights reserved.</p>
+  </footer>
+</body>
+</html>

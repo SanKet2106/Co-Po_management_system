@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CO-OP Portal</title>
+  <!-- Bootstrap -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+  <!-- Icons -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons/font/bootstrap-icons.css" rel="stylesheet">
+  <style>
+    body {
+      background: linear-gradient(to right, #f8f9fa, #eef2f7);
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    }
+    .branch-card {
+      transition: transform 0.3s, box-shadow 0.3s;
+      border-radius: 15px;
+    }
+    .branch-card:hover {
+      transform: translateY(-8px);
+      box-shadow: 0 8px 25px rgba(0, 0, 0, 0.15);
+    }
+    .section-title {
+      font-weight: 700;
+      margin-bottom: 20px;
+    }
+    .info-section {
+      background: #ffffff;
+      border-radius: 15px;
+      padding: 30px;
+      box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+      margin-top: 50px;
+    }
+    footer {
+      background: #0d6efd;
+    }
+  </style>
+</head>
+<body>
+  <!-- Navbar -->
+<nav class="navbar navbar-expand-lg navbar-dark bg-primary shadow-sm sticky-top">
+  <div class="container">
+    <a class="navbar-brand fw-bold fs-4" href="#">CO-OP Portal</a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse justify-content-end" id="navbarNav">
+      <ul class="navbar-nav">
+        <li class="nav-item"><a class="nav-link active" href="#">Home</a></li>
+        <li class="nav-item"><a class="nav-link" href="#branches">Branches</a></li>
+        <li class="nav-item"><a class="nav-link" href="#info">About CO/PO</a></li>
+        <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<!-- Hero Section -->
+<section class="hero d-flex align-items-center text-center text-light" style="
+  background: linear-gradient(rgba(13,110,253,0.8), rgba(13,110,253,0.8)), url('https://images.unsplash.com/photo-1529070538774-1843cb3265df?ixlib=rb-4.0.3&auto=format&fit=crop&w=1950&q=80') no-repeat center center/cover;
+  height: 75vh;
+">
+  <div class="container">
+    <h1 class="fw-bold display-3 mb-4">Welcome to CO-OP Portal</h1>
+    <p class="lead fs-4 mb-5">Explore your branch and discover Courses, Course Outcomes (COs), and Program Outcomes (POs).</p>
+  </div>
+</section>
+
+
+  <!-- Branch Section -->
+  <div class="container">
+    <h2 class="text-center section-title pt-5">Choose Your Branch</h2>
+    <div class="row mt-4 g-4">
+      <!-- CSE (AIML) -->
+      <div class="col-md-4">
+        <div class="card branch-card shadow-sm h-100 text-center">
+          <div class="card-body">
+            <i class="bi bi-robot fs-1 text-primary"></i>
+            <h4 class="card-title mt-3">CSE (AIML)</h4>
+            <p class="card-text">AI & ML focused curriculum with future-ready skills.</p>
+            <a href="cse.html" class="btn btn-outline-primary">View Courses</a>
+          </div>
+        </div>
+      </div>
+      
+      <!-- CSE -->
+      <div class="col-md-4">
+        <div class="card branch-card shadow-sm h-100 text-center">
+          <div class="card-body">
+            <i class="bi bi-laptop fs-1 text-success"></i>
+            <h4 class="card-title mt-3">CSE</h4>
+            <p class="card-text">Core Computer Science & Engineering curriculum.</p>
+            <a href="cse_aiml.html" class="btn btn-outline-success">View Courses</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Electrical -->
+      <div class="col-md-4">
+        <div class="card branch-card shadow-sm h-100 text-center">
+          <div class="card-body">
+            <i class="bi bi-lightning-charge fs-1 text-warning"></i>
+            <h4 class="card-title mt-3">Electrical Engineering</h4>
+            <p class="card-text">Power systems, electronics, and control systems.</p>
+            <a href="elec.html" class="btn btn-outline-warning">View Courses</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Mechanical -->
+      <div class="col-md-4">
+        <div class="card branch-card shadow-sm h-100 text-center">
+          <div class="card-body">
+            <i class="bi bi-gear-wide-connected fs-1 text-danger"></i>
+            <h4 class="card-title mt-3">Mechanical Engineering</h4>
+            <p class="card-text">Design, Manufacturing, and Thermal Sciences.</p>
+            <a href="mach.html" class="btn btn-outline-danger">View Courses</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Computer -->
+      <div class="col-md-4">
+        <div class="card branch-card shadow-sm h-100 text-center">
+          <div class="card-body">
+            <i class="bi bi-cpu fs-1 text-info"></i>
+            <h4 class="card-title mt-3">Computer Engineering</h4>
+            <p class="card-text">Hardware-software integration and embedded systems.</p>
+            <a href="comp.html" class="btn btn-outline-info">View Courses</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Mechatronics -->
+      <div class="col-md-4">
+        <div class="card branch-card shadow-sm h-100 text-center">
+          <div class="card-body">
+            <i class="bi bi-robot fs-1 text-secondary"></i>
+            <h4 class="card-title mt-3">Mechatronics</h4>
+            <p class="card-text">Automation, Robotics, and Control Engineering.</p>
+            <a href="mtr.html" class="btn btn-outline-secondary">View Courses</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+ <!-- Info Section -->
+<div class="container my-5">
+  <h2 class="text-center fw-bold mb-4" style="color:#343a40;">📘 What are COs and POs?</h2>
+  <p class="text-center text-muted mb-5">
+    Course Outcomes (COs) and Program Outcomes (POs) help track the effectiveness of learning and curriculum design.
+  </p>
+
+  <div class="row g-4">
+
+    <!-- COs Card -->
+    <div class="col-md-6">
+      <div class="card h-100 shadow border-0 hover-card">
+        <div class="card-body">
+          <div class="d-flex align-items-center mb-3">
+            <div class="icon-circle bg-gradient-primary text-white me-3">
+              <i class="bi bi-journal-text fs-4"></i>
+            </div>
+            <h4 class="fw-bold m-0 text-primary">Course Outcomes (COs)</h4>
+          </div>
+          <p>COs are specific, measurable statements describing what students should achieve by the end of a course. They are directly linked to POs.</p>
+          <ul class="list-unstyled ps-3">
+            <li>✅ <strong>CO1:</strong> Understand the fundamentals of Data Structures.</li>
+            <li>✅ <strong>CO2:</strong> Apply algorithms to solve computational problems.</li>
+            <li>✅ <strong>CO3:</strong> Develop efficient code for real-world applications.</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+
+    <!-- POs Card -->
+    <div class="col-md-6">
+      <div class="card h-100 shadow border-0 hover-card">
+        <div class="card-body">
+          <div class="d-flex align-items-center mb-3">
+            <div class="icon-circle bg-gradient-success text-white me-3">
+              <i class="bi bi-award fs-4"></i>
+            </div>
+            <h4 class="fw-bold m-0 text-success">Program Outcomes (POs)</h4>
+          </div>
+          <p>POs are broad competencies graduates are expected to demonstrate at the end of their program, aligned with accreditation bodies (NBA/NAAC).</p>
+          <ul class="list-unstyled ps-3">
+            <li>🌟 <strong>PO1:</strong> Engineering Knowledge</li>
+            <li>🌟 <strong>PO2:</strong> Problem Analysis</li>
+            <li>🌟 <strong>PO3:</strong> Design & Development of Solutions</li>
+            <li>🌟 <strong>PO4:</strong> Modern Tool Usage</li>
+            <li>🌟 <strong>PO5:</strong> Ethics & Professional Responsibility</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</div>
+
+<!-- Custom CSS -->
+<style>
+  .hover-card {
+    transition: transform 0.3s, box-shadow 0.3s;
+  }
+  .hover-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+  }
+  .icon-circle {
+    width: 50px;
+    height: 50px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+  }
+  .bg-gradient-primary {
+    background: linear-gradient(135deg, #6a11cb, #2575fc);
+  }
+  .bg-gradient-success {
+    background: linear-gradient(135deg, #11998e, #38ef7d);
+  }
+</style>
+
+
+  <!-- Footer -->
+  <footer class="text-light text-center py-3 mt-5">
+    <p class="mb-0">© 2025 CO-OP Portal | Designed with ❤️</p>
+  </footer>
+</body>
+</html>
